@@ -4,6 +4,12 @@ A Power BI and Python portfolio project exploring employee turnover patterns and
 
 **Portfolio by [Hussain Ali](https://github.com/itshussainsprojects)**
 
+## Project walkthrough
+
+The problem is finding which groups warrant investigation without turning a descriptive result into an individual hiring decision. The workflow prepares the table, compares group-level turnover rates, and evaluates candidate classifiers on held-out data. The figure below is an original notebook output, not a Power BI screenshot.
+
+![Notebook chart: group-level employee attrition patterns](images/notebook-analysis-01.png)
+
 ## What it covers
 
 - Explore turnover by role, tenure and work-related characteristics.
