@@ -12,6 +12,14 @@ A Power BI and Python portfolio project exploring employee turnover patterns and
 
 **Models compared:** Logistic regression, random forest and gradient boosting.
 
+## What the analysis found
+
+**Problem.** A single turnover rate hides which groups and working conditions are associated with exits.
+
+**Approach.** Explore attrition by role and work conditions, then compare Logistic Regression, Random Forest and Gradient Boosting on a stratified 80/20 split. Use ROC-AUC to compare ranking performance and Power BI to communicate patterns and model risk bands in aggregate.
+
+**Evidence.** In the stored run, Gradient Boosting achieved **0.849 ROC-AUC** versus **0.842** for Logistic Regression. Observed attrition was **51.5%** among overtime records and **45.5%** among non-overtime records. These are dataset associations, not causal findings or grounds for decisions about individuals.
+
 ## Power BI report pages
 
 - Attrition Overview
